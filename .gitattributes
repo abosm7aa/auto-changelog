@@ -1,0 +1,2 @@
+# Tests compare templates and fixtures byte for byte, so use LF on every platform
+* text=auto eol=lf

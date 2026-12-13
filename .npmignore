@@ -1,0 +1,8 @@
+/.github
+/coverage
+/scripts
+/test
+.gitattributes
+.markdownlintrc
+.travis.yml
+codecov.yml
